@@ -1,5 +1,5 @@
 # Terrain Segmentation for Off-Road Ground Robots
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538834.svg)](https://doi.org/10.5281/zenodo.25538834)
 **Student:** Sai Vandana Boora  
 **Programme:** Master's in Robotics Engineering, University of Europe for Applied Sciences  
 **Model:** U-Net | **Dataset:** RUGD sample | **Framework:** PyTorch
