@@ -1,0 +1,269 @@
+CELL 1
+PROJECT: TERRAIN SEGMENTATION
+--------------------------------
+PyTorch Version: 2.11.0+cpu
+CPU available: Yes
+GPU available: False
+Running on CPU
+--------------------------------
+Environment initialized successfully!
+
+
+
+CELL 2
+Checking Kaggle input directory...
+
+Folder: /kaggle/input
+
+Folder: /kaggle/input/datasets
+
+Folder: /kaggle/input/datasets/saivandanaboora
+
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion
+
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data
+File: RUGD_annotation-colormap.txt
+
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/annotations
+File: creek_00001.png
+File: creek_02001.png
+File: park-1_00001.png
+File: park-1_02001.png
+File: park-2_00501.png
+
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/images
+File: creek_00001.png
+File: creek_02001.png
+File: park-1_00001.png
+File: park-1_02001.png
+File: park-2_00501.png
+
+Dataset checking completed!
+
+
+
+CELL 3
+Available datasets:
+['datasets']
+
+
+
+CELL 4
+Folder: /kaggle/input
+Subfolders: ['datasets']
+Files: []
+Folder: /kaggle/input/datasets
+Subfolders: ['saivandanaboora']
+Files: []
+Folder: /kaggle/input/datasets/saivandanaboora
+Subfolders: ['rugd-terrain-segmentaion']
+Files: []
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion
+Subfolders: ['RUGD_sample-data']
+Files: []
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data
+Subfolders: ['annotations', 'images']
+Files: ['RUGD_annotation-colormap.txt']
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/annotations
+Subfolders: []
+Files: ['creek_00001.png', 'creek_02001.png', 'park-1_00001.png', 'park-1_02001.png', 'park-2_00501.png', 'park-2_02001.png', 'park-8_00001.png', 'trail-10_00001.png', 'trail-11_00001.png', 'trail-11_02001.png']
+Folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/images
+Subfolders: []
+Files: ['creek_00001.png', 'creek_02001.png', 'park-1_00001.png', 'park-1_02001.png', 'park-2_00501.png', 'park-2_02001.png', 'park-8_00001.png', 'trail-10_00001.png', 'trail-11_00001.png', 'trail-11_02001.png']
+
+
+
+CELL 5
+Dataset found successfully!
+Image folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/images
+Mask folder: /kaggle/input/datasets/saivandanaboora/rugd-terrain-segmentaion/RUGD_sample-data/annotations
+Total Images: 26
+Total Masks: 26
+Image examples: ['creek_00001.png', 'creek_02001.png', 'park-1_00001.png', 'park-1_02001.png', 'park-2_00501.png']
+Mask examples: ['creek_00001.png', 'creek_02001.png', 'park-1_00001.png', 'park-1_02001.png', 'park-2_00501.png']
+
+
+
+CELL 6
+<Figure size 1200x500 with 2 Axes>
+Image size: (688, 550)
+Mask size: (688, 550)
+Mask mode: RGB
+
+
+
+CELL 7
+RUGD TERRAIN CLASS COLOURS
+0 void 0 0 0
+1 dirt 108 64 20
+2 sand 255 229 204
+3 grass 0 102 0
+4 tree 0 255 0
+5 pole 0 153 153
+6 water 0 128 255
+7 sky 0 0 255
+8 vehicle 255 255 0
+9 container/generic-object 255 0 127
+10 asphalt 64 64 64
+11 gravel 255 128 0
+12 building 255 0 0
+13 mulch 153 76 0
+14 rock-bed 102 102 0
+15 log 102 0 0
+16 bicycle 0 255 128
+17 person 204 153 255
+18 fence 102 0 204
+19 bush 255 153 204
+20 sign 0 102 102
+21 rock 153 204 255
+22 bridge 102 255 255
+23 concrete 101 101 11
+24 picnic-table 114 85 47
+
+
+Unique colours in sample mask:
+Total colours: 12
+[[  0   0 255]
+ [  0 102   0]
+ [  0 128 255]
+ [  0 255   0]
+ [102 102   0]
+ [102 255 255]
+ [108  64  20]
+ [153 204 255]
+ [255   0 127]
+ [255 153 204]
+ [255 229 204]
+ [255 255   0]]
+
+
+
+CELL 8
+Total terrain classes: 25
+Original mask shape: (550, 688, 3)
+Converted mask shape: (550, 688)
+Class IDs found: [ 1  2  3  4  6  7  8  9 14 19 21 22]
+
+
+
+CELL 9
+Total annotation masks checked: 26
+Total pixels checked: 9838400
+Unknown RGB colours: 0
+Unknown colours: set()
+SUCCESS: All annotation colours are valid!
+
+
+
+CELL 10
+Constructor signature: (image_path, mask_path, color_map)
+Dataset class corrected successfully!
+
+
+
+CELL 11
+Total images: 26
+
+
+
+CELL 12
+Dataset preparation successful!
+Total images: 26
+Training images: 20
+Validation images: 6
+
+
+
+CELL 13
+<Figure size 1600x800 with 8 Axes>
+
+
+CELL 15
+Device: cpu
+U-Net model initialized successfully!
+
+
+
+CELL 16
+Input shape: torch.Size([4, 3, 256, 256])
+Mask shape: torch.Size([4, 256, 256])
+Output shape: torch.Size([4, 25, 256, 256])
+Minimum class ID: 1
+Maximum class ID: 24
+Model forward pass successful!
+
+
+
+CELL 17
+Epoch 1/10 | Train Loss: 2.8788 | Val Loss: 3.2251
+Epoch 2/10 | Train Loss: 2.5313 | Val Loss: 3.1425
+Epoch 3/10 | Train Loss: 2.3642 | Val Loss: 3.0504
+Epoch 4/10 | Train Loss: 2.1903 | Val Loss: 3.0635
+Epoch 5/10 | Train Loss: 2.1252 | Val Loss: 2.9852
+Epoch 6/10 | Train Loss: 2.0159 | Val Loss: 2.8039
+Epoch 7/10 | Train Loss: 1.9176 | Val Loss: 2.7518
+Epoch 8/10 | Train Loss: 1.8050 | Val Loss: 2.6041
+Epoch 9/10 | Train Loss: 1.7267 | Val Loss: 2.5716
+Epoch 10/10 | Train Loss: 1.6653 | Val Loss: 1.8785
+Model training completed successfully!
+
+
+
+CELL 18
+<Figure size 1000x600 with 1 Axes>
+
+
+CELL 19
+MODEL EVALUATION RESULTS
+----------------------------
+Pixel Accuracy: 55.68%
+Mean IoU: 0.1096
+Mean IoU Percentage: 10.96%
+Model evaluation completed successfully!
+
+
+
+CELL 20
+<Figure size 1400x1200 with 2 Axes>
+Confusion matrix generated successfully!
+
+
+
+CELL 21
+<Figure size 1200x1600 with 12 Axes>
+Terrain segmentation prediction successful!
+
+
+
+CELL 22
+U-Net model saved successfully!
+Saved location: /kaggle/working/unet_terrain_model.pth
+Model size: 29.69 MB
+
+
+
+CELL 23
+Evaluation results saved successfully!
+
+   Model Dataset  Total Images  Training Images  Validation Images  \
+0  U-Net    RUGD            26               20                  6   
+
+   Number of Classes  Epochs  Pixel Accuracy (%)  Mean IoU  Mean IoU (%)  
+0                 25      10               55.68    0.1096         10.96  
+
+
+CELL 24
+Added: confusion_matrix.png
+Added: segmentation_results.png
+Added: evaluation_results.csv
+Added: unet_terrain_model.pth
+Added: loss_curve.png
+
+ZIP file created successfully!
+Saved location: /kaggle/working/Terrain_Segmentation_Project.zip
+ZIP size: 28.65 MB
+
+
+
+CELL 25
+/kaggle/working/Terrain_Segmentation_Project.zip

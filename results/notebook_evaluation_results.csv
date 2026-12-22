@@ -1,0 +1,2 @@
+Model,Dataset,Total Images,Training Images,Validation Images,Number of Classes,Epochs,Pixel Accuracy (%),Mean IoU,Mean IoU (%)
+U-Net,RUGD,26,20,6,25,10,55.68,0.1096,10.96
